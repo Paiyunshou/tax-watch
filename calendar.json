@@ -24,6 +24,18 @@
    "title": "财政部关于实施《政府综合财务报告编制操作指南》的通知",
    "url": "https://gks.mof.gov.cn/guizhangzhidu/202611/t20261104_4004093.htm"
   },
+  "1c742fc83a824c7e": {
+   "added_at": "2026-12-02T08:11:52+00:00",
+   "doc_no": "国家税务总局公告2026年第24号",
+   "effective_date": "2027-01-01",
+   "event_id": "1c742fc83a824c7e",
+   "issuer": "国家税务总局",
+   "risk_level": "高",
+   "signed_date": "2026-12-01",
+   "source": "税务总局-税务规范性文件",
+   "title": "国家税务总局关于发布《增值税及附加税费申报表》及有关征管事项的公告",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254020/content.html"
+  },
   "378c8a0a78a63a1d": {
    "added_at": "2026-10-31T08:02:07+00:00",
    "doc_no": "财政部 税务总局 工业和信息化部公告2026年第19号",
@@ -71,6 +83,18 @@
    "source": "财政部-政策发布",
    "title": "《财政部门行使行政处罚裁量权指导规范》修订印发",
    "url": "http://tfs.mof.gov.cn/zhengcefabu/202611/t20261111_4004415.htm"
+  },
+  "8078185967c4c4c6": {
+   "added_at": "2026-12-02T08:11:58+00:00",
+   "doc_no": "国家税务总局公告2026年第23号",
+   "effective_date": "2027-01-01",
+   "event_id": "8078185967c4c4c6",
+   "issuer": "国家税务总局",
+   "risk_level": "低",
+   "signed_date": "2026-11-13",
+   "source": "税务总局-税务规范性文件",
+   "title": "国家税务总局关于税务检查证有关事项的公告",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5253943/content.html"
   },
   "a013b7ff50d53ea0": {
    "added_at": "2026-11-25T20:06:28+00:00",
@@ -133,6 +157,6 @@
    "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5253359/content.html"
   }
  },
- "updated_at": "2026-11-26T19:46:02+00:00",
+ "updated_at": "2026-12-02T08:12:11+00:00",
  "version": 1
 }

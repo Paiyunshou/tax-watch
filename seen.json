@@ -1,8 +1,8 @@
 {
  "sources": {
   "外汇局-政策法规": {
-   "last_ok": "2026-11-26T19:45:55+00:00",
-   "last_run": "2026-11-26T19:45:55+00:00",
+   "last_ok": "2026-12-02T08:12:05+00:00",
+   "last_run": "2026-12-02T08:12:05+00:00",
    "urls": {
     "https://www.safe.gov.cn/safe/2024/1227/25581.html": {
      "pushed": false,
@@ -130,8 +130,8 @@
    }
   },
   "海关总署-政策文件(国务院库)": {
-   "last_ok": "2026-11-26T19:46:02+00:00",
-   "last_run": "2026-11-26T19:46:02+00:00",
+   "last_ok": "2026-12-02T08:12:11+00:00",
+   "last_run": "2026-12-02T08:12:11+00:00",
    "urls": {
     "https://www.gov.cn/zhengce/zhengceku/202603/content_7063537.htm": {
      "pushed": false,
@@ -155,8 +155,8 @@
    }
   },
   "税务总局-工作通知": {
-   "last_ok": "2026-11-26T19:45:53+00:00",
-   "last_run": "2026-11-26T19:45:53+00:00",
+   "last_ok": "2026-12-02T08:12:03+00:00",
+   "last_run": "2026-12-02T08:12:03+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c102424/c5233098/content.html": {
      "pushed": false,
@@ -291,8 +291,8 @@
    }
   },
   "税务总局-意见征集": {
-   "last_ok": "2026-11-26T19:45:43+00:00",
-   "last_run": "2026-11-26T19:45:43+00:00",
+   "last_ok": "2026-12-02T08:11:31+00:00",
+   "last_run": "2026-12-02T08:11:31+00:00",
    "urls": {
     "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5237598/content.html": {
      "pushed": false,
@@ -378,8 +378,8 @@
    }
   },
   "税务总局-税务规范性文件": {
-   "last_ok": "2026-11-26T19:45:48+00:00",
-   "last_run": "2026-11-26T19:45:48+00:00",
+   "last_ok": "2026-12-02T08:11:58+00:00",
+   "last_run": "2026-12-02T08:11:58+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239258/content.html": {
      "pushed": false,
@@ -656,12 +656,24 @@
      "seen_at": "2026-11-10T04:16:35+00:00",
      "title": "国家税务总局中国国家铁路集团有限公司关于进一步优化铁路旅客运输领域全面数字化电子发票有关事项的公告",
      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5253359/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5253943/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-02T08:11:58+00:00",
+     "title": "国家税务总局关于税务检查证有关事项的公告",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5253943/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254020/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-02T08:11:52+00:00",
+     "title": "国家税务总局关于发布《增值税及附加税费申报表》及有关征管事项的公告",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254020/content.html"
     }
    }
   },
   "税务总局-财税文件": {
-   "last_ok": "2026-11-26T19:45:52+00:00",
-   "last_run": "2026-11-26T19:45:52+00:00",
+   "last_ok": "2026-12-02T08:12:01+00:00",
+   "last_run": "2026-12-02T08:12:01+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5247182/content.html": {
      "pushed": false,
@@ -935,8 +947,8 @@
    }
   },
   "财政部-意见征集": {
-   "last_ok": "2026-11-26T19:45:46+00:00",
-   "last_run": "2026-11-26T19:45:46+00:00",
+   "last_ok": "2026-12-02T08:11:38+00:00",
+   "last_run": "2026-12-02T08:11:38+00:00",
    "urls": {
     "http://gks.mof.gov.cn/gongzuodongtai/202510/t20251028_3975062.htm": {
      "pushed": false,
@@ -1064,6 +1076,12 @@
      "title": "关于就国际可持续准则理事会发布的《国际财务报告准则可持续披露实务公...",
      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261109_4004283.htm"
     },
+    "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm": {
+     "pushed": true,
+     "seen_at": "2026-12-02T08:11:38+00:00",
+     "title": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿...",
+     "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm"
+    },
     "http://szs.mof.gov.cn/gongzuodongtai/202608/t20260828_3996244.htm": {
      "pushed": false,
      "seen_at": "2026-10-31T15:51:06+00:00",
@@ -1115,8 +1133,8 @@
    }
   },
   "财政部-政策发布": {
-   "last_ok": "2026-11-26T19:45:54+00:00",
-   "last_run": "2026-11-26T19:45:54+00:00",
+   "last_ok": "2026-12-02T08:12:04+00:00",
+   "last_run": "2026-12-02T08:12:04+00:00",
    "urls": {
     "http://gks.mof.gov.cn/guizhangzhidu/202609/t20260911_3997286.htm": {
      "pushed": false,
