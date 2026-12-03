@@ -189,8 +189,11 @@ def items_from_json_api(src: dict, fetcher: Fetcher) -> list[dict]:
             "codeId": api.get("code_id", ""),
             "page": page,
             "size": int(api.get("page_size", 20)),
-            "relateSubChannels": "false",
         }
+        # 「全库」汇总栏目（如 c100006）必须带 relateSubChannels=true，带 false 会返回 0 条；
+        # 分类栏目带不带都一样。所以只在配置里显式写了才带这个参数。
+        if api.get("relate_sub_channels") is not None:
+            payload["relateSubChannels"] = "true" if api["relate_sub_channels"] else "false"
         method = (api.get("method") or "POST").upper()
         headers = {"Referer": src.get("url", endpoint),
                    "X-Requested-With": "XMLHttpRequest"}

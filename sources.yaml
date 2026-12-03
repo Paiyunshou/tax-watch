@@ -135,6 +135,7 @@ sources:
       endpoint: https://www.chinatax.gov.cn/getFileListByCodeId
       method: POST
       channel_id: 29a88b67e4b149cfa9fac7919dfb08a5
+      relate_sub_channels: true    # 全库栏目必须为 true，否则接口返回 0 条
       page_size: 20
       max_pages: 2
 
