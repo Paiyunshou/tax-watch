@@ -80,8 +80,12 @@ python watch.py --dry-run --source 税务总局-财税文件 --limit 1
 > `--dry-run` 不会污染 `seen.json`，可以反复跑。
 > 想从头再抓一遍，删掉 `seen.json` 即可。
 
-三个源已实测可抓（2026-10）：税务总局法规库（接口）、财政部政策发布、外汇局政策法规。
+已实测可抓（2026-12）：税务总局法规库 5 个分类栏目 + **全库汇总栏目 `c100006`**（含法律、
+行政法规、税务规章、其他文件，最全）、财政部政策发布、外汇局政策法规、海关（走国务院政策库）。
+注意：全库栏目调用 `/getFileListByCodeId` 必须带 `relateSubChannels=true`，带 `false` 会返回 0 条。
 海关总署当前有 WAF + 证书链问题（返回 412），配置里按规则标成 `auth-cookie` 并跳过。
+Actions 的 `schedule` 经常晚 3–8 小时，所以 `hermes_side/trigger_fetch.py` 会在每天合成日报前
+当场 `workflow_dispatch` 一次并等它跑完，保证日报用的是当天数据。
 
 ---
 
