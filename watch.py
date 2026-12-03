@@ -627,6 +627,16 @@ def process_source(src: dict, seen: dict, defaults: dict, args: argparse.Namespa
     known: dict = bucket.setdefault("urls", {})
 
     fresh = [it for it in items if norm_url(it["url"]) not in known and keyword_ok(it["title"], src)]
+    # 跨源去重：「全库」栏目与各分类栏目大量重叠，同一条文只让先跑到的源处理一次
+    # （分类源排在前面，保留类别归属；全库源只兜底分类源漏掉的）
+    if src.get("dedupe_across_sources", True):
+        others: set[str] = set()
+        for other, ob in (seen.get("sources") or {}).items():
+            if other != name:
+                others.update((ob or {}).get("urls") or {})
+        if others:
+            fresh = [it for it in fresh if norm_url(it["url"]) not in others]
+
     # 关键：按发布日期从新到旧挑，绝不按列表顺序（列表顺序常常是栏目顺序，会先吐最旧的积压）
     fresh.sort(key=lambda it: (it.get("date") or ""), reverse=True)
     limit = args.limit or int(src.get("max_new_per_source", defaults.get("max_new_per_source", 8)))

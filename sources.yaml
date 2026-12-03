@@ -25,9 +25,10 @@
 #
 # 【fgk 法规库怎么换栏目】打开 https://fgk.chinatax.gov.cn 里你关心的栏目页，
 #   按 Ctrl+U 看网页源码，搜 "var channelId"，后面引号里那串 32 位 ID 就是 channel_id。
-#   已经实测可用的栏目（2026-10 数据）：
-#     c100009 法律 75 条 | c100010 行政法规 65 条 | c100012 税务规范性文件 1926 条
-#     c100013 其他文件 489 条 | c102416 财税文件 1533 条 | c102424 工作通知 814 条
+#   已经实测可用的栏目（2026-12 数据）：
+#     c100006 全库汇总 5029 条（不分栏目，全部按发布时间倒序，最全、最推荐兜底）
+#     c100009 法律 | c100010 行政法规 | c100011 税务规章 | c100012 税务规范性文件
+#     c100013 其他文件 | c102416 财税文件 | c102424 工作通知
 # =============================================================================
 
 defaults:
@@ -113,6 +114,29 @@ sources:
       channel_id: 7778c3a40a344de3a36ca88a2548f5f8
       page_size: 20
       max_pages: 1
+
+  # ------------------------------------------------- 法规库「全库」最新（兜底 + 最全）
+  # https://fgk.chinatax.gov.cn/zcfgk/c100006/listflfg.html 是法规库的**全库汇总**栏目：
+  # 不分类别，把法律 / 行政法规 / 税务规章 / 规范性文件 / 其他文件 / 财税文件 / 工作通知
+  # 全部混在一起按发布时间倒序排列（total 5000+）。上面几个分类栏目漏掉的「税务规章
+  # （c100011）」「其他文件（c100013）」以及跨类别联合发文，都在这里出现。
+  # 放在所有分类源**之后**：同一条文先由分类源收录（保留类别归属），这里只兜底。
+  # watch.py 有跨源去重（同一 URL 在任一源出现过就不再处理），不会重复推送。
+  - name: 税务总局-法规库全库
+    type: public
+    enabled: true
+    mode: json_api
+    url: https://fgk.chinatax.gov.cn/zcfgk/c100006/listflfg.html
+    base_url: https://fgk.chinatax.gov.cn
+    url_host_rewrite: fgk.chinatax.gov.cn
+    content_selector: "div.arc_cont"
+    max_new_per_source: 10
+    api:
+      endpoint: https://www.chinatax.gov.cn/getFileListByCodeId
+      method: POST
+      channel_id: 29a88b67e4b149cfa9fac7919dfb08a5
+      page_size: 20
+      max_pages: 2
 
   # ------------------------------------------------------------------ 财政部
   - name: 财政部-政策发布
