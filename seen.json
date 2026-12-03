@@ -1,8 +1,8 @@
 {
  "sources": {
   "外汇局-政策法规": {
-   "last_ok": "2026-12-02T08:12:05+00:00",
-   "last_run": "2026-12-02T08:12:05+00:00",
+   "last_ok": "2026-12-03T01:40:46+00:00",
+   "last_run": "2026-12-03T01:40:46+00:00",
    "urls": {
     "https://www.safe.gov.cn/safe/2024/1227/25581.html": {
      "pushed": false,
@@ -130,8 +130,8 @@
    }
   },
   "海关总署-政策文件(国务院库)": {
-   "last_ok": "2026-12-02T08:12:11+00:00",
-   "last_run": "2026-12-02T08:12:11+00:00",
+   "last_ok": "2026-12-03T01:40:53+00:00",
+   "last_run": "2026-12-03T01:40:53+00:00",
    "urls": {
     "https://www.gov.cn/zhengce/zhengceku/202603/content_7063537.htm": {
      "pushed": false,
@@ -155,8 +155,8 @@
    }
   },
   "税务总局-工作通知": {
-   "last_ok": "2026-12-02T08:12:03+00:00",
-   "last_run": "2026-12-02T08:12:03+00:00",
+   "last_ok": "2026-12-03T01:39:14+00:00",
+   "last_run": "2026-12-03T01:39:14+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c102424/c5233098/content.html": {
      "pushed": false,
@@ -291,8 +291,8 @@
    }
   },
   "税务总局-意见征集": {
-   "last_ok": "2026-12-02T08:11:31+00:00",
-   "last_run": "2026-12-02T08:11:31+00:00",
+   "last_ok": "2026-12-03T01:39:07+00:00",
+   "last_run": "2026-12-03T01:39:07+00:00",
    "urls": {
     "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5237598/content.html": {
      "pushed": false,
@@ -377,9 +377,83 @@
     }
    }
   },
+  "税务总局-法规库全库": {
+   "last_ok": "2026-12-03T01:40:43+00:00",
+   "last_run": "2026-12-03T01:40:43+00:00",
+   "urls": {
+    "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5253911/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-03T01:39:27+00:00",
+     "title": "税务行政复议规则",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5253911/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5250797/content.html": {
+     "pushed": false,
+     "seen_at": "2026-12-03T01:40:43+00:00",
+     "skip": "stale",
+     "title": "人力资源社会保障部教育部财政部国家税务总局关于失业保险支持企业稳岗扩岗的通知",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5250797/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5251192/content.html": {
+     "pushed": false,
+     "seen_at": "2026-12-03T01:40:32+00:00",
+     "skip": "stale",
+     "title": "市场监管总局公安部商务部税务总局关于综合治理加油机作弊常态化监管执法工作的指导意见",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5251192/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5251956/content.html": {
+     "pushed": false,
+     "seen_at": "2026-12-03T01:40:23+00:00",
+     "skip": "stale",
+     "title": "人力资源社会保障部办公厅财政部办公厅国家税务总局办公厅关于加强失业保险有关工作的通知",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5251956/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5252089/content.html": {
+     "pushed": false,
+     "seen_at": "2026-12-03T01:40:15+00:00",
+     "skip": "stale",
+     "title": "商务部等9部门关于促进航空保税维修高质量发展的意见",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5252089/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5252167/content.html": {
+     "pushed": false,
+     "seen_at": "2026-12-03T01:40:02+00:00",
+     "skip": "stale",
+     "title": "中华人民共和国农业农村部中华人民共和国财政部中华人民共和国海关总署国家税务总局国家林业和草原局公告第1048号",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5252167/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5252236/content.html": {
+     "pushed": false,
+     "seen_at": "2026-12-03T01:40:10+00:00",
+     "skip": "stale",
+     "title": "工业和信息化部办公厅财政部办公厅国家税务总局办公厅关于2026年度享受增值税加计抵减政策的先进制造业企业名单制定工作有关事项的通知",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5252236/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5252806/content.html": {
+     "pushed": false,
+     "seen_at": "2026-12-03T01:39:55+00:00",
+     "skip": "stale",
+     "title": "工业和信息化部国家发展改革委财政部税务总局关于开展2026年度享受增值税加计抵减政策的集成电路企业清单制定工作的通知",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5252806/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5253125/content.html": {
+     "pushed": false,
+     "seen_at": "2026-12-03T01:39:49+00:00",
+     "skip": "stale",
+     "title": "工业和信息化部办公厅国家网信办秘书局税务总局办公厅国家知识产权局办公室关于进一步防范不良中介机构影响优质中小企业培育认定的通知",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5253125/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5253965/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-03T01:39:45+00:00",
+     "title": "国家互联网信息办公室中央编办工业和信息化部公安部交通运输部中国人民银行海关总署国家税务总局国家市场监督管理总局国家外汇管理局国家密码管理局关于印发《分布式数字身份互通互认应用规定》的通知",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5253965/content.html"
+    }
+   }
+  },
   "税务总局-税务规范性文件": {
-   "last_ok": "2026-12-02T08:11:58+00:00",
-   "last_run": "2026-12-02T08:11:58+00:00",
+   "last_ok": "2026-12-03T01:39:11+00:00",
+   "last_run": "2026-12-03T01:39:11+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239258/content.html": {
      "pushed": false,
@@ -672,8 +746,8 @@
    }
   },
   "税务总局-财税文件": {
-   "last_ok": "2026-12-02T08:12:01+00:00",
-   "last_run": "2026-12-02T08:12:01+00:00",
+   "last_ok": "2026-12-03T01:39:13+00:00",
+   "last_run": "2026-12-03T01:39:13+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5247182/content.html": {
      "pushed": false,
@@ -947,8 +1021,8 @@
    }
   },
   "财政部-意见征集": {
-   "last_ok": "2026-12-02T08:11:38+00:00",
-   "last_run": "2026-12-02T08:11:38+00:00",
+   "last_ok": "2026-12-03T01:39:09+00:00",
+   "last_run": "2026-12-03T01:39:09+00:00",
    "urls": {
     "http://gks.mof.gov.cn/gongzuodongtai/202510/t20251028_3975062.htm": {
      "pushed": false,
@@ -1133,8 +1207,8 @@
    }
   },
   "财政部-政策发布": {
-   "last_ok": "2026-12-02T08:12:04+00:00",
-   "last_run": "2026-12-02T08:12:04+00:00",
+   "last_ok": "2026-12-03T01:40:45+00:00",
+   "last_run": "2026-12-03T01:40:45+00:00",
    "urls": {
     "http://gks.mof.gov.cn/guizhangzhidu/202609/t20260911_3997286.htm": {
      "pushed": false,
