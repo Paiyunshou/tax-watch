@@ -60,6 +60,18 @@
    "title": "财政部关于实施《政府部门财务报告编制操作指南》的通知",
    "url": "http://gks.mof.gov.cn/guizhangzhidu/202611/t20261104_4004092.htm"
   },
+  "408ab3b2410ea863": {
+   "added_at": "2026-12-12T00:31:31+00:00",
+   "doc_no": "财关税〔2026〕35号",
+   "effective_date": "2027-01-01",
+   "event_id": "408ab3b2410ea863",
+   "issuer": "财政部、海关总署、税务总局",
+   "risk_level": "高",
+   "signed_date": "2026-11-30",
+   "source": "财政部-政策发布",
+   "title": "财政部等三部门明确平潭综合实验区货物进出口税收政策",
+   "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261211_4006372.htm"
+  },
   "411635d63c410e8e": {
    "added_at": "2026-12-03T01:39:27+00:00",
    "doc_no": "国家税务总局令第63号",
@@ -169,6 +181,6 @@
    "url": "https://gks.mof.gov.cn/guizhangzhidu/202611/t20261104_4004092.htm"
   }
  },
- "updated_at": "2026-12-10T00:31:25+00:00",
+ "updated_at": "2026-12-12T00:31:38+00:00",
  "version": 1
 }

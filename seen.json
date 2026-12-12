@@ -1,8 +1,8 @@
 {
  "sources": {
   "外汇局-政策法规": {
-   "last_ok": "2026-12-10T00:31:19+00:00",
-   "last_run": "2026-12-10T00:31:19+00:00",
+   "last_ok": "2026-12-12T00:31:33+00:00",
+   "last_run": "2026-12-12T00:31:33+00:00",
    "urls": {
     "https://www.safe.gov.cn/safe/2024/1227/25581.html": {
      "pushed": false,
@@ -130,8 +130,8 @@
    }
   },
   "海关总署-政策文件(国务院库)": {
-   "last_ok": "2026-12-10T00:31:25+00:00",
-   "last_run": "2026-12-10T00:31:25+00:00",
+   "last_ok": "2026-12-12T00:31:38+00:00",
+   "last_run": "2026-12-12T00:31:38+00:00",
    "urls": {
     "https://www.gov.cn/zhengce/zhengceku/202603/content_7063537.htm": {
      "pushed": false,
@@ -291,8 +291,8 @@
    }
   },
   "税务总局-意见征集": {
-   "last_ok": "2026-12-10T00:30:53+00:00",
-   "last_run": "2026-12-10T00:30:53+00:00",
+   "last_ok": "2026-12-12T00:31:14+00:00",
+   "last_run": "2026-12-12T00:31:14+00:00",
    "urls": {
     "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5237598/content.html": {
      "pushed": false,
@@ -378,8 +378,8 @@
    }
   },
   "税务总局-法规库全库": {
-   "last_ok": "2026-12-10T00:31:17+00:00",
-   "last_run": "2026-12-10T00:31:17+00:00",
+   "last_ok": "2026-12-12T00:31:22+00:00",
+   "last_run": "2026-12-12T00:31:22+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5253911/content.html": {
      "pushed": true,
@@ -465,8 +465,8 @@
    }
   },
   "税务总局-税务规范性文件": {
-   "last_ok": "2026-12-10T00:30:59+00:00",
-   "last_run": "2026-12-10T00:30:59+00:00",
+   "last_ok": "2026-12-12T00:31:19+00:00",
+   "last_run": "2026-12-12T00:31:19+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239258/content.html": {
      "pushed": false,
@@ -1034,8 +1034,8 @@
    }
   },
   "财政部-意见征集": {
-   "last_ok": "2026-12-10T00:30:56+00:00",
-   "last_run": "2026-12-10T00:30:56+00:00",
+   "last_ok": "2026-12-12T00:31:16+00:00",
+   "last_run": "2026-12-12T00:31:16+00:00",
    "urls": {
     "http://gks.mof.gov.cn/gongzuodongtai/202510/t20251028_3975062.htm": {
      "pushed": false,
@@ -1220,8 +1220,8 @@
    }
   },
   "财政部-政策发布": {
-   "last_ok": "2026-12-10T00:31:18+00:00",
-   "last_run": "2026-12-10T00:31:18+00:00",
+   "last_ok": "2026-12-12T00:31:31+00:00",
+   "last_run": "2026-12-12T00:31:31+00:00",
    "urls": {
     "http://gks.mof.gov.cn/guizhangzhidu/202609/t20260911_3997286.htm": {
      "pushed": false,
@@ -1457,6 +1457,12 @@
      "seen_at": "2026-11-25T20:05:35+00:00",
      "title": "国务院关税税则委员会关于调整对原产于美国的进口商品加征关税措施的公告",
      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202611/t20261109_4004260.htm"
+    },
+    "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261211_4006372.htm": {
+     "pushed": true,
+     "seen_at": "2026-12-12T00:31:31+00:00",
+     "title": "财政部等三部门明确平潭综合实验区货物进出口税收政策",
+     "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261211_4006372.htm"
     },
     "https://jjs.mof.gov.cn/zhengcefagui/202606/t20260604_3991164.htm": {
      "pushed": false,
