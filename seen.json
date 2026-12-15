@@ -1,8 +1,8 @@
 {
  "sources": {
   "外汇局-政策法规": {
-   "last_ok": "2026-12-15T00:32:12+00:00",
-   "last_run": "2026-12-15T00:32:12+00:00",
+   "last_ok": "2026-12-15T07:53:48+00:00",
+   "last_run": "2026-12-15T07:53:48+00:00",
    "urls": {
     "https://www.safe.gov.cn/safe/2024/1227/25581.html": {
      "pushed": false,
@@ -136,8 +136,8 @@
    }
   },
   "海关总署-政策文件(国务院库)": {
-   "last_ok": "2026-12-15T00:32:18+00:00",
-   "last_run": "2026-12-15T00:32:18+00:00",
+   "last_ok": "2026-12-15T07:53:53+00:00",
+   "last_run": "2026-12-15T07:53:53+00:00",
    "urls": {
     "https://www.gov.cn/zhengce/zhengceku/202603/content_7063537.htm": {
      "pushed": false,
@@ -297,8 +297,8 @@
    }
   },
   "税务总局-意见征集": {
-   "last_ok": "2026-12-15T00:31:11+00:00",
-   "last_run": "2026-12-15T00:31:11+00:00",
+   "last_ok": "2026-12-15T07:53:37+00:00",
+   "last_run": "2026-12-15T07:53:37+00:00",
    "urls": {
     "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5237598/content.html": {
      "pushed": false,
@@ -380,12 +380,18 @@
      "seen_at": "2026-11-03T17:59:34+00:00",
      "title": "《国家税务总局关于修改〈电力产品增值税征收管理办法〉的决定（征求意见稿）》公开征求意见的通知",
      "url": "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5253288/content.html"
+    },
+    "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5254284/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-15T07:53:37+00:00",
+     "title": "《国家税务总局关于发布修订后的〈企业所得税税前扣除凭证管理办法〉的公告（征求意见稿）》公开征求意见的通知",
+     "url": "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5254284/content.html"
     }
    }
   },
   "税务总局-法规库全库": {
-   "last_ok": "2026-12-15T00:31:49+00:00",
-   "last_run": "2026-12-15T00:31:49+00:00",
+   "last_ok": "2026-12-15T07:53:44+00:00",
+   "last_run": "2026-12-15T07:53:44+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5253911/content.html": {
      "pushed": true,
@@ -483,8 +489,8 @@
    }
   },
   "税务总局-税务规范性文件": {
-   "last_ok": "2026-12-15T00:31:25+00:00",
-   "last_run": "2026-12-15T00:31:25+00:00",
+   "last_ok": "2026-12-15T07:53:42+00:00",
+   "last_run": "2026-12-15T07:53:42+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239258/content.html": {
      "pushed": false,
@@ -1058,8 +1064,8 @@
    }
   },
   "财政部-意见征集": {
-   "last_ok": "2026-12-15T00:31:13+00:00",
-   "last_run": "2026-12-15T00:31:13+00:00",
+   "last_ok": "2026-12-15T07:53:39+00:00",
+   "last_run": "2026-12-15T07:53:39+00:00",
    "urls": {
     "http://gks.mof.gov.cn/gongzuodongtai/202510/t20251028_3975062.htm": {
      "pushed": false,
@@ -1244,8 +1250,8 @@
    }
   },
   "财政部-政策发布": {
-   "last_ok": "2026-12-15T00:32:02+00:00",
-   "last_run": "2026-12-15T00:32:02+00:00",
+   "last_ok": "2026-12-15T07:53:45+00:00",
+   "last_run": "2026-12-15T07:53:45+00:00",
    "urls": {
     "http://gks.mof.gov.cn/guizhangzhidu/202609/t20260911_3997286.htm": {
      "pushed": false,
