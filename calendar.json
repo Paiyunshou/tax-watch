@@ -60,6 +60,18 @@
    "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
    "url": "https://www.safe.gov.cn/safe/2026/1214/28237.html"
   },
+  "2b781b4d7640320a": {
+   "added_at": "2026-12-17T16:50:51+00:00",
+   "doc_no": "财会〔2026〕16号",
+   "effective_date": "2027-01-01",
+   "event_id": "2b781b4d7640320a",
+   "issuer": "财政部",
+   "risk_level": "中",
+   "signed_date": "2026-12-03",
+   "source": "财政部-政策发布",
+   "title": "财政部印发《政府会计准则制度解释第8号》",
+   "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm"
+  },
   "378c8a0a78a63a1d": {
    "added_at": "2026-10-31T08:02:07+00:00",
    "doc_no": "财政部 税务总局 工业和信息化部公告2026年第19号",
@@ -241,6 +253,6 @@
    "url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm"
   }
  },
- "updated_at": "2026-12-16T00:31:27+00:00",
+ "updated_at": "2026-12-17T16:50:57+00:00",
  "version": 1
 }
