@@ -1,8 +1,8 @@
 {
  "sources": {
   "外汇局-政策法规": {
-   "last_ok": "2026-12-18T00:31:49+00:00",
-   "last_run": "2026-12-18T00:31:49+00:00",
+   "last_ok": "2026-12-18T16:28:25+00:00",
+   "last_run": "2026-12-18T16:28:25+00:00",
    "urls": {
     "https://www.safe.gov.cn/safe/2024/1227/25581.html": {
      "pushed": false,
@@ -136,8 +136,8 @@
    }
   },
   "海关总署-政策文件(国务院库)": {
-   "last_ok": "2026-12-18T00:31:56+00:00",
-   "last_run": "2026-12-18T00:31:56+00:00",
+   "last_ok": "2026-12-18T16:28:31+00:00",
+   "last_run": "2026-12-18T16:28:31+00:00",
    "urls": {
     "https://www.gov.cn/zhengce/zhengceku/202603/content_7063537.htm": {
      "pushed": false,
@@ -297,8 +297,8 @@
    }
   },
   "税务总局-意见征集": {
-   "last_ok": "2026-12-18T00:31:37+00:00",
-   "last_run": "2026-12-18T00:31:37+00:00",
+   "last_ok": "2026-12-18T16:27:36+00:00",
+   "last_run": "2026-12-18T16:27:36+00:00",
    "urls": {
     "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5237598/content.html": {
      "pushed": false,
@@ -386,12 +386,18 @@
      "seen_at": "2026-12-15T07:53:37+00:00",
      "title": "《国家税务总局关于发布修订后的〈企业所得税税前扣除凭证管理办法〉的公告（征求意见稿）》公开征求意见的通知",
      "url": "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5254284/content.html"
+    },
+    "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5254357/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-18T16:27:36+00:00",
+     "title": "《国家税务总局关于规范互联网财税软件企业涉税服务有关事项的公告（征求意见稿）》公开征求意见",
+     "url": "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5254357/content.html"
     }
    }
   },
   "税务总局-法规库全库": {
-   "last_ok": "2026-12-18T00:31:47+00:00",
-   "last_run": "2026-12-18T00:31:47+00:00",
+   "last_ok": "2026-12-18T16:28:22+00:00",
+   "last_run": "2026-12-18T16:28:22+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5253911/content.html": {
      "pushed": true,
@@ -489,8 +495,8 @@
    }
   },
   "税务总局-税务规范性文件": {
-   "last_ok": "2026-12-18T00:31:44+00:00",
-   "last_run": "2026-12-18T00:31:44+00:00",
+   "last_ok": "2026-12-18T16:27:47+00:00",
+   "last_run": "2026-12-18T16:27:47+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239258/content.html": {
      "pushed": false,
@@ -785,6 +791,12 @@
      "seen_at": "2026-12-15T00:31:25+00:00",
      "title": "国家税务总局关于调整消费税征收环节等有关征管事项的公告",
      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254274/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254375/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-18T16:27:47+00:00",
+     "title": "国家税务总局工业和信息化部关于发布《免征车辆购置税的设有固定装置的非运输专用作业车辆目录》（第二十四批）的公告",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254375/content.html"
     }
    }
   },
@@ -1064,8 +1076,8 @@
    }
   },
   "财政部-意见征集": {
-   "last_ok": "2026-12-18T00:31:39+00:00",
-   "last_run": "2026-12-18T00:31:39+00:00",
+   "last_ok": "2026-12-18T16:27:38+00:00",
+   "last_run": "2026-12-18T16:27:38+00:00",
    "urls": {
     "http://gks.mof.gov.cn/gongzuodongtai/202510/t20251028_3975062.htm": {
      "pushed": false,
@@ -1250,8 +1262,8 @@
    }
   },
   "财政部-政策发布": {
-   "last_ok": "2026-12-18T00:31:48+00:00",
-   "last_run": "2026-12-18T00:31:48+00:00",
+   "last_ok": "2026-12-18T16:28:23+00:00",
+   "last_run": "2026-12-18T16:28:23+00:00",
    "urls": {
     "http://gks.mof.gov.cn/guizhangzhidu/202609/t20260911_3997286.htm": {
      "pushed": false,
