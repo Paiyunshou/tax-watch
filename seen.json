@@ -1,8 +1,8 @@
 {
  "sources": {
   "外汇局-政策法规": {
-   "last_ok": "2026-12-19T00:31:30+00:00",
-   "last_run": "2026-12-19T00:31:30+00:00",
+   "last_ok": "2026-12-21T19:55:02+00:00",
+   "last_run": "2026-12-21T19:55:02+00:00",
    "urls": {
     "https://www.safe.gov.cn/safe/2024/1227/25581.html": {
      "pushed": false,
@@ -136,8 +136,8 @@
    }
   },
   "海关总署-政策文件(国务院库)": {
-   "last_ok": "2026-12-19T00:31:37+00:00",
-   "last_run": "2026-12-19T00:31:37+00:00",
+   "last_ok": "2026-12-21T19:55:11+00:00",
+   "last_run": "2026-12-21T19:55:11+00:00",
    "urls": {
     "https://www.gov.cn/zhengce/zhengceku/202603/content_7063537.htm": {
      "pushed": false,
@@ -297,8 +297,8 @@
    }
   },
   "税务总局-意见征集": {
-   "last_ok": "2026-12-19T00:31:20+00:00",
-   "last_run": "2026-12-19T00:31:20+00:00",
+   "last_ok": "2026-12-21T19:54:42+00:00",
+   "last_run": "2026-12-21T19:54:42+00:00",
    "urls": {
     "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5237598/content.html": {
      "pushed": false,
@@ -396,8 +396,8 @@
    }
   },
   "税务总局-法规库全库": {
-   "last_ok": "2026-12-19T00:31:28+00:00",
-   "last_run": "2026-12-19T00:31:28+00:00",
+   "last_ok": "2026-12-21T19:55:00+00:00",
+   "last_run": "2026-12-21T19:55:00+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5253911/content.html": {
      "pushed": true,
@@ -480,6 +480,12 @@
      "title": "商务部办公厅等8单位关于推进企业出海服务“高效办成一件事”的通知",
      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5254171/content.html"
     },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5254405/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-21T19:55:00+00:00",
+     "title": "生态环境部中央精神文明建设办公室国家发展和改革委员会教育部工业和信息化部公安部自然资源部住房城乡建设部交通运输部文化和旅游部国务院国资委税务总局市场监管总局国家铁路局中国民航局中国国家铁路集团有限公司关于印发《“十五五”噪声污染防治行动计划》的通知",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5254405/content.html"
+    },
     "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254245/content.html": {
      "pushed": true,
      "seen_at": "2026-12-15T00:31:49+00:00",
@@ -491,12 +497,18 @@
      "seen_at": "2026-12-15T00:31:41+00:00",
      "title": "财政部海关总署税务总局关于调整消费税征收环节等有关事项的公告",
      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254256/content.html"
+    },
+    "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254402/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-21T19:54:56+00:00",
+     "title": "财政部税务总局关于确认中国红十字会总会等群众团体2027年度—2029年度公益性捐赠税前扣除资格的公告",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254402/content.html"
     }
    }
   },
   "税务总局-税务规范性文件": {
-   "last_ok": "2026-12-19T00:31:25+00:00",
-   "last_run": "2026-12-19T00:31:25+00:00",
+   "last_ok": "2026-12-21T19:54:46+00:00",
+   "last_run": "2026-12-21T19:54:46+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239258/content.html": {
      "pushed": false,
@@ -1076,8 +1088,8 @@
    }
   },
   "财政部-意见征集": {
-   "last_ok": "2026-12-19T00:31:21+00:00",
-   "last_run": "2026-12-19T00:31:21+00:00",
+   "last_ok": "2026-12-21T19:54:43+00:00",
+   "last_run": "2026-12-21T19:54:43+00:00",
    "urls": {
     "http://gks.mof.gov.cn/gongzuodongtai/202510/t20251028_3975062.htm": {
      "pushed": false,
@@ -1262,8 +1274,8 @@
    }
   },
   "财政部-政策发布": {
-   "last_ok": "2026-12-19T00:31:28+00:00",
-   "last_run": "2026-12-19T00:31:28+00:00",
+   "last_ok": "2026-12-21T19:55:00+00:00",
+   "last_run": "2026-12-21T19:55:00+00:00",
    "urls": {
     "http://gks.mof.gov.cn/guizhangzhidu/202609/t20260911_3997286.htm": {
      "pushed": false,

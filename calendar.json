@@ -144,6 +144,18 @@
    "title": "财政部 海关总署 税务总局关于调整消费税征收环节等有关事项的公告",
    "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254256/content.html"
   },
+  "71eff38687faa273": {
+   "added_at": "2026-12-21T19:54:56+00:00",
+   "doc_no": "财政部 税务总局公告2026年第32号",
+   "effective_date": "2027-01-01",
+   "event_id": "71eff38687faa273",
+   "issuer": "财政部、国家税务总局",
+   "risk_level": "低",
+   "signed_date": "2026-12-14",
+   "source": "税务总局-法规库全库",
+   "title": "财政部 税务总局关于确认中国红十字会总会等群众团体2027年度—2029年度公益性捐赠税前扣除资格的公告",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254402/content.html"
+  },
   "7ac28f558e061f00": {
    "added_at": "2026-12-15T00:31:25+00:00",
    "doc_no": "国家税务总局公告2026年第25号",
@@ -253,6 +265,6 @@
    "url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm"
   }
  },
- "updated_at": "2026-12-19T00:31:37+00:00",
+ "updated_at": "2026-12-21T19:55:11+00:00",
  "version": 1
 }
