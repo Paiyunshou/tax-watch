@@ -1,8 +1,8 @@
 {
  "sources": {
   "外汇局-政策法规": {
-   "last_ok": "2026-12-22T03:27:53+00:00",
-   "last_run": "2026-12-22T03:27:53+00:00",
+   "last_ok": "2026-12-22T17:39:09+00:00",
+   "last_run": "2026-12-22T17:39:09+00:00",
    "urls": {
     "https://www.safe.gov.cn/safe/2024/1227/25581.html": {
      "pushed": false,
@@ -136,8 +136,8 @@
    }
   },
   "海关总署-政策文件(国务院库)": {
-   "last_ok": "2026-12-22T03:27:59+00:00",
-   "last_run": "2026-12-22T03:27:59+00:00",
+   "last_ok": "2026-12-22T17:39:14+00:00",
+   "last_run": "2026-12-22T17:39:14+00:00",
    "urls": {
     "https://www.gov.cn/zhengce/zhengceku/202603/content_7063537.htm": {
      "pushed": false,
@@ -297,8 +297,8 @@
    }
   },
   "税务总局-意见征集": {
-   "last_ok": "2026-12-22T03:27:43+00:00",
-   "last_run": "2026-12-22T03:27:43+00:00",
+   "last_ok": "2026-12-22T17:38:55+00:00",
+   "last_run": "2026-12-22T17:38:55+00:00",
    "urls": {
     "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5237598/content.html": {
      "pushed": false,
@@ -396,8 +396,8 @@
    }
   },
   "税务总局-法规库全库": {
-   "last_ok": "2026-12-22T03:27:51+00:00",
-   "last_run": "2026-12-22T03:27:51+00:00",
+   "last_ok": "2026-12-22T17:39:07+00:00",
+   "last_run": "2026-12-22T17:39:07+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5253911/content.html": {
      "pushed": true,
@@ -486,6 +486,12 @@
      "title": "生态环境部中央精神文明建设办公室国家发展和改革委员会教育部工业和信息化部公安部自然资源部住房城乡建设部交通运输部文化和旅游部国务院国资委税务总局市场监管总局国家铁路局中国民航局中国国家铁路集团有限公司关于印发《“十五五”噪声污染防治行动计划》的通知",
      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5254405/content.html"
     },
+    "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5254418/content.html": {
+     "pushed": true,
+     "seen_at": "2026-12-22T17:39:07+00:00",
+     "title": "科技部工业和信息化部财政部海关总署税务总局关于发布“十五五”期间科普用品免税进口商品清单（第一批）的通知",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5254418/content.html"
+    },
     "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254245/content.html": {
      "pushed": true,
      "seen_at": "2026-12-15T00:31:49+00:00",
@@ -507,8 +513,8 @@
    }
   },
   "税务总局-税务规范性文件": {
-   "last_ok": "2026-12-22T03:27:47+00:00",
-   "last_run": "2026-12-22T03:27:47+00:00",
+   "last_ok": "2026-12-22T17:38:58+00:00",
+   "last_run": "2026-12-22T17:38:58+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239258/content.html": {
      "pushed": false,
@@ -1088,8 +1094,8 @@
    }
   },
   "财政部-意见征集": {
-   "last_ok": "2026-12-22T03:27:44+00:00",
-   "last_run": "2026-12-22T03:27:44+00:00",
+   "last_ok": "2026-12-22T17:38:56+00:00",
+   "last_run": "2026-12-22T17:38:56+00:00",
    "urls": {
     "http://gks.mof.gov.cn/gongzuodongtai/202510/t20251028_3975062.htm": {
      "pushed": false,
@@ -1274,8 +1280,8 @@
    }
   },
   "财政部-政策发布": {
-   "last_ok": "2026-12-22T03:27:51+00:00",
-   "last_run": "2026-12-22T03:27:51+00:00",
+   "last_ok": "2026-12-22T17:39:08+00:00",
+   "last_run": "2026-12-22T17:39:08+00:00",
    "urls": {
     "http://gks.mof.gov.cn/guizhangzhidu/202609/t20260911_3997286.htm": {
      "pushed": false,
