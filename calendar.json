@@ -72,6 +72,18 @@
    "title": "财政部印发《政府会计准则制度解释第8号》",
    "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm"
   },
+  "2bf182cf67dd8e1c": {
+   "added_at": "2026-12-28T21:03:20+00:00",
+   "doc_no": "税委会公告2026年第7号",
+   "effective_date": "2027-01-01",
+   "event_id": "2bf182cf67dd8e1c",
+   "issuer": "国务院关税税则委员会",
+   "risk_level": "高",
+   "signed_date": "2026-12-25",
+   "source": "财政部-政策发布",
+   "title": "国务院关税税则委员会关于2027年关税调整方案的公告",
+   "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm"
+  },
   "378c8a0a78a63a1d": {
    "added_at": "2026-10-31T08:02:07+00:00",
    "doc_no": "财政部 税务总局 工业和信息化部公告2026年第19号",
@@ -252,6 +264,18 @@
    "title": "关于印发《分布式数字身份互通互认应用规定》的通知",
    "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5253965/content.html"
   },
+  "aefb95a0cf2bce4f": {
+   "added_at": "2026-12-28T21:03:17+00:00",
+   "doc_no": "税委会公告2026年第8号",
+   "effective_date": "2027-01-01",
+   "event_id": "aefb95a0cf2bce4f",
+   "issuer": "国务院关税税则委员会",
+   "risk_level": "中",
+   "signed_date": "2026-12-25",
+   "source": "财政部-政策发布",
+   "title": "《中华人民共和国进出口税则（2027）》发布",
+   "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007458.htm"
+  },
   "c0505cc71bc38780": {
    "added_at": "2026-11-25T20:05:58+00:00",
    "doc_no": "财库〔2026〕15号",
@@ -275,8 +299,20 @@
    "source": "财政部-政策发布",
    "title": "财政部 海关总署 税务总局关于调整消费税征收环节等有关事项的公告",
    "url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm"
+  },
+  "f74713c43bb257c3": {
+   "added_at": "2026-12-28T21:03:12+00:00",
+   "doc_no": "财政部 税务总局公告2026年第33号",
+   "effective_date": "2027-01-01",
+   "event_id": "f74713c43bb257c3",
+   "issuer": "财政部、国家税务总局",
+   "risk_level": "高",
+   "signed_date": "2026-12-23",
+   "source": "税务总局-法规库全库",
+   "title": "财政部 税务总局关于明确契税有关事项的公告",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254533/content.html"
   }
  },
- "updated_at": "2026-12-28T02:19:28+00:00",
+ "updated_at": "2026-12-28T21:03:27+00:00",
  "version": 1
 }
