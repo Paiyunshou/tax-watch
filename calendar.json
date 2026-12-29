@@ -252,6 +252,18 @@
    "title": "国家外汇管理局关于进一步优化经常项目外汇管理有关事项的通知",
    "url": "https://www.safe.gov.cn/safe/2026/1223/28292.html"
   },
+  "ac32f1518f2f92a8": {
+   "added_at": "2026-12-29T18:15:02+00:00",
+   "doc_no": "财金〔2026〕165号",
+   "effective_date": "2027-01-01",
+   "event_id": "ac32f1518f2f92a8",
+   "issuer": "财政部、国家发展改革委、工业和信息化部、商务部、中国人民银行、金融监管总局",
+   "risk_level": "中",
+   "signed_date": "2026-12-28",
+   "source": "财政部-政策发布",
+   "title": "财政部等六部门印发通知延续并优化实施财政金融协同促内需有关政策",
+   "url": "http://jrs.mof.gov.cn/zhengcefabu/phjr/202612/t20261229_4007619.htm"
+  },
   "ae76df29adc35f78": {
    "added_at": "2026-12-03T01:39:45+00:00",
    "doc_no": "国信办发文〔2026〕9号",
@@ -313,6 +325,6 @@
    "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254533/content.html"
   }
  },
- "updated_at": "2026-12-29T04:22:47+00:00",
+ "updated_at": "2026-12-29T18:15:10+00:00",
  "version": 1
 }
