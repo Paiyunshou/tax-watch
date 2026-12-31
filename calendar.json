@@ -144,6 +144,18 @@
    "title": "财政部门行使行政处罚裁量权指导规范",
    "url": "https://tfs.mof.gov.cn/zhengcefabu/202611/t20261111_4004415.htm"
   },
+  "4ebe4c6eefdfb683": {
+   "added_at": "2026-12-31T18:02:18+00:00",
+   "doc_no": "财会〔2026〕25号",
+   "effective_date": "2027-01-01",
+   "event_id": "4ebe4c6eefdfb683",
+   "issuer": "财政部",
+   "risk_level": "中",
+   "signed_date": "2026-12-16",
+   "source": "财政部-政策发布",
+   "title": "企业会计准则——会计科目和主要账务处理",
+   "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261229_4007601.htm"
+  },
   "6d252c4647d42928": {
    "added_at": "2026-12-15T00:31:41+00:00",
    "doc_no": "财政部 海关总署 税务总局公告2026年第31号",
@@ -155,6 +167,18 @@
    "source": "税务总局-法规库全库",
    "title": "财政部 海关总署 税务总局关于调整消费税征收环节等有关事项的公告",
    "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254256/content.html"
+  },
+  "6ef6669d60f30759": {
+   "added_at": "2026-12-31T18:02:22+00:00",
+   "doc_no": "财会〔2026〕22号",
+   "effective_date": "2027-01-01",
+   "event_id": "6ef6669d60f30759",
+   "issuer": "财政部",
+   "risk_level": "中",
+   "signed_date": "2026-12-15",
+   "source": "财政部-政策发布",
+   "title": "财政部印发一般企业财务报表格式及编制说明",
+   "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261225_4007326.htm"
   },
   "71eff38687faa273": {
    "added_at": "2026-12-21T19:54:56+00:00",
@@ -337,6 +361,6 @@
    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm"
   }
  },
- "updated_at": "2026-12-31T02:58:20+00:00",
+ "updated_at": "2026-12-31T18:02:30+00:00",
  "version": 1
 }

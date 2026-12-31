@@ -1,8 +1,8 @@
 {
  "sources": {
   "外汇局-政策法规": {
-   "last_ok": "2026-12-31T02:58:14+00:00",
-   "last_run": "2026-12-31T02:58:14+00:00",
+   "last_ok": "2026-12-31T18:02:23+00:00",
+   "last_run": "2026-12-31T18:02:23+00:00",
    "urls": {
     "https://www.safe.gov.cn/safe/2024/1227/25581.html": {
      "pushed": false,
@@ -142,8 +142,8 @@
    }
   },
   "海关总署-政策文件(国务院库)": {
-   "last_ok": "2026-12-31T02:58:20+00:00",
-   "last_run": "2026-12-31T02:58:20+00:00",
+   "last_ok": "2026-12-31T18:02:30+00:00",
+   "last_run": "2026-12-31T18:02:30+00:00",
    "urls": {
     "https://www.gov.cn/zhengce/zhengceku/202603/content_7063537.htm": {
      "pushed": false,
@@ -303,8 +303,8 @@
    }
   },
   "税务总局-意见征集": {
-   "last_ok": "2026-12-31T02:57:58+00:00",
-   "last_run": "2026-12-31T02:57:58+00:00",
+   "last_ok": "2026-12-31T18:01:54+00:00",
+   "last_run": "2026-12-31T18:01:54+00:00",
    "urls": {
     "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5237598/content.html": {
      "pushed": false,
@@ -402,8 +402,8 @@
    }
   },
   "税务总局-法规库全库": {
-   "last_ok": "2026-12-31T02:58:06+00:00",
-   "last_run": "2026-12-31T02:58:06+00:00",
+   "last_ok": "2026-12-31T18:02:11+00:00",
+   "last_run": "2026-12-31T18:02:11+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5253911/content.html": {
      "pushed": true,
@@ -544,8 +544,8 @@
    }
   },
   "税务总局-税务规范性文件": {
-   "last_ok": "2026-12-31T02:58:03+00:00",
-   "last_run": "2026-12-31T02:58:03+00:00",
+   "last_ok": "2026-12-31T18:02:09+00:00",
+   "last_run": "2026-12-31T18:02:09+00:00",
    "urls": {
     "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5239258/content.html": {
      "pushed": false,
@@ -1125,8 +1125,8 @@
    }
   },
   "财政部-意见征集": {
-   "last_ok": "2026-12-31T02:57:58+00:00",
-   "last_run": "2026-12-31T02:57:58+00:00",
+   "last_ok": "2026-12-31T18:02:06+00:00",
+   "last_run": "2026-12-31T18:02:06+00:00",
    "urls": {
     "http://gks.mof.gov.cn/gongzuodongtai/202510/t20251028_3975062.htm": {
      "pushed": false,
@@ -1260,6 +1260,12 @@
      "title": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿...",
      "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm"
     },
+    "http://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261230_4007667.htm": {
+     "pushed": true,
+     "seen_at": "2026-12-31T18:02:06+00:00",
+     "title": "关于就《替代所得税的税费列示（征求意见稿）》公开征求意见的函",
+     "url": "http://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261230_4007667.htm"
+    },
     "http://szs.mof.gov.cn/gongzuodongtai/202608/t20260828_3996244.htm": {
      "pushed": false,
      "seen_at": "2026-10-31T15:51:06+00:00",
@@ -1311,8 +1317,8 @@
    }
   },
   "财政部-政策发布": {
-   "last_ok": "2026-12-31T02:58:13+00:00",
-   "last_run": "2026-12-31T02:58:13+00:00",
+   "last_ok": "2026-12-31T18:02:22+00:00",
+   "last_run": "2026-12-31T18:02:22+00:00",
    "urls": {
     "http://gks.mof.gov.cn/guizhangzhidu/202609/t20260911_3997286.htm": {
      "pushed": false,
@@ -1476,6 +1482,12 @@
      "title": "财政部印发《会计人才体系建设实施方案（2026—2030年）》",
      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261223_4007189.htm"
     },
+    "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261225_4007326.htm": {
+     "pushed": true,
+     "seen_at": "2026-12-31T18:02:22+00:00",
+     "title": "财政部印发一般企业财务报表格式及编制说明",
+     "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261225_4007326.htm"
+    },
     "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007422.htm": {
      "pushed": true,
      "seen_at": "2026-12-30T21:56:00+00:00",
@@ -1493,6 +1505,12 @@
      "seen_at": "2026-12-30T21:55:52+00:00",
      "title": "《〈企业可持续披露准则第1号——气候（试行）〉行业应用指南（第101号—第109号）》印发",
      "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261228_4007550.htm"
+    },
+    "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261229_4007601.htm": {
+     "pushed": true,
+     "seen_at": "2026-12-31T18:02:18+00:00",
+     "title": "《企业会计准则——会计科目和主要账务处理》修订印发",
+     "url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261229_4007601.htm"
     },
     "http://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202611/t20261124_4005326.htm": {
      "pushed": false,
