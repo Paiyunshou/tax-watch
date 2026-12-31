@@ -323,8 +323,20 @@
    "source": "税务总局-法规库全库",
    "title": "财政部 税务总局关于明确契税有关事项的公告",
    "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5254533/content.html"
+  },
+  "ffb2abcfef5b0e12": {
+   "added_at": "2026-12-31T02:58:13+00:00",
+   "doc_no": "税委会公告2026年第9号",
+   "effective_date": "2027-01-01",
+   "event_id": "ffb2abcfef5b0e12",
+   "issuer": "国务院关税税则委员会",
+   "risk_level": "高",
+   "signed_date": "2026-12-31",
+   "source": "财政部-政策发布",
+   "title": "国务院关税税则委员会关于调整对原产于加拿大的部分进口商品加征关税措施的公告",
+   "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm"
   }
  },
- "updated_at": "2026-12-31T00:30:58+00:00",
+ "updated_at": "2026-12-31T02:58:20+00:00",
  "version": 1
 }
