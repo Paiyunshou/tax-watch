@@ -84,6 +84,18 @@
    "title": "国务院关税税则委员会关于2027年关税调整方案的公告",
    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261228_4007457.htm"
   },
+  "335d8c26b59f9600": {
+   "added_at": "2027-01-01T03:05:00+00:00",
+   "doc_no": "国家税务总局令第64号",
+   "effective_date": "2027-01-01",
+   "event_id": "335d8c26b59f9600",
+   "issuer": "国家税务总局",
+   "risk_level": "中",
+   "signed_date": "2027-01-01",
+   "source": "税务总局-法规库全库",
+   "title": "非居民企业机构、场所企业所得税管理办法",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5254703/content.html"
+  },
   "378c8a0a78a63a1d": {
    "added_at": "2026-10-31T08:02:07+00:00",
    "doc_no": "财政部 税务总局 工业和信息化部公告2026年第19号",
@@ -228,6 +240,18 @@
    "title": "国家税务总局关于税务检查证有关事项的公告",
    "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5253943/content.html"
   },
+  "873c511720658618": {
+   "added_at": "2027-01-01T03:04:56+00:00",
+   "doc_no": "国家税务总局令第65号",
+   "effective_date": "2027-01-01",
+   "event_id": "873c511720658618",
+   "issuer": "国家税务总局",
+   "risk_level": "高",
+   "signed_date": "2027-01-01",
+   "source": "税务总局-法规库全库",
+   "title": "国家税务总局关于修改《消费税若干具体问题的规定》的决定",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5254706/content.html"
+  },
   "a013b7ff50d53ea0": {
    "added_at": "2026-11-25T20:06:28+00:00",
    "doc_no": "财预〔2026〕67号",
@@ -361,6 +385,6 @@
    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm"
   }
  },
- "updated_at": "2026-12-31T18:02:30+00:00",
+ "updated_at": "2027-01-01T03:05:07+00:00",
  "version": 1
 }
